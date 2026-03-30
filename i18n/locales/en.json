@@ -1,0 +1,86 @@
+{
+  "nav": {
+    "home": "Home",
+    "solutions": "Solutions",
+    "products": "Products",
+    "resources": "Resources",
+    "news": "News",
+    "about": "About",
+    "contact": "Contact",
+    "menu": "Open menu"
+  },
+  "lang": {
+    "switch": "Language"
+  },
+  "footer": {
+    "contact": "Contact",
+    "links": "Quick links",
+    "rights": "All rights reserved.",
+    "defaultTagline": "A leading consumer electronics company with in-house manufacturing and nationwide sales.",
+    "contactPlaceholder": "Please use the contact form."
+  },
+  "home": {
+    "heroTitle": "Smart Electrical · Global Service",
+    "heroSubtitle": "Zhifeng Micro Electric operates its own plants and sales network, delivering reliable products and solutions.",
+    "statsTitle": "Overview",
+    "statFactory": "Production base",
+    "statNetwork": "Sales network",
+    "statYears": "Industry experience",
+    "solutionsTeaser": "Solutions",
+    "productsTeaser": "Products",
+    "latestNews": "Latest news",
+    "viewAll": "View all",
+    "readMore": "Learn more"
+  },
+  "list": {
+    "empty": "No content yet",
+    "back": "Back to list",
+    "published": "Published"
+  },
+  "contact": {
+    "title": "Contact us",
+    "intro": "Leave your request and we will get back to you.",
+    "name": "Name",
+    "company": "Company",
+    "email": "Email",
+    "phone": "Phone",
+    "message": "Message",
+    "submit": "Submit",
+    "success": "Submitted (demo).",
+    "required": "Please fill required fields"
+  },
+  "about": {
+    "title": "About us"
+  },
+  "admin": {
+    "login": "Admin login",
+    "username": "Username",
+    "password": "Password",
+    "signIn": "Sign in",
+    "dashboard": "Dashboard",
+    "logout": "Logout",
+    "manage": "Content",
+    "site": "Site settings",
+    "edit": "Edit",
+    "create": "Create",
+    "save": "Save",
+    "delete": "Delete",
+    "locale": "Locale",
+    "slug": "Slug",
+    "title": "Title",
+    "summary": "Summary",
+    "content": "Content",
+    "coverUrl": "Cover image URL",
+    "order": "Order",
+    "category": "Category",
+    "specs": "Specs (one per line)",
+    "type": "Type",
+    "fileUrl": "File URL",
+    "date": "Date",
+    "tagline": "Tagline",
+    "phone": "Phone",
+    "email": "Email",
+    "address": "Address",
+    "blocks": "Blocks (JSON)"
+  }
+}

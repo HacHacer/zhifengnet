@@ -1,0 +1,86 @@
+{
+  "nav": {
+    "home": "首页",
+    "solutions": "解决方案",
+    "products": "产品中心",
+    "resources": "资源中心",
+    "news": "新闻资讯",
+    "about": "关于我们",
+    "contact": "联系我们",
+    "menu": "打开菜单"
+  },
+  "lang": {
+    "switch": "切换语言"
+  },
+  "footer": {
+    "contact": "联系方式",
+    "links": "快速链接",
+    "rights": "保留所有权利。",
+    "defaultTagline": "电子消费行业领先企业，集研发、生产与销售于一体。",
+    "contactPlaceholder": "请至联系我们页面留言。"
+  },
+  "home": {
+    "heroTitle": "智造电气 · 服务全球",
+    "heroSubtitle": "致丰微电器拥有自有工厂与全国销售网络，为合作伙伴提供可靠产品与解决方案。",
+    "statsTitle": "企业概览",
+    "statFactory": "生产基地",
+    "statNetwork": "销售网络",
+    "statYears": "行业积淀",
+    "solutionsTeaser": "解决方案",
+    "productsTeaser": "产品中心",
+    "latestNews": "最新动态",
+    "viewAll": "查看全部",
+    "readMore": "了解更多"
+  },
+  "list": {
+    "empty": "暂无内容",
+    "back": "返回列表",
+    "published": "发布日期"
+  },
+  "contact": {
+    "title": "联系我们",
+    "intro": "欢迎留下您的需求，我们将尽快与您联系。",
+    "name": "姓名",
+    "company": "公司",
+    "email": "邮箱",
+    "phone": "电话",
+    "message": "留言",
+    "submit": "提交",
+    "success": "提交成功（演示）。",
+    "required": "请填写必填项"
+  },
+  "about": {
+    "title": "关于我们"
+  },
+  "admin": {
+    "login": "后台登录",
+    "username": "用户名",
+    "password": "密码",
+    "signIn": "登录",
+    "dashboard": "控制台",
+    "logout": "退出",
+    "manage": "内容管理",
+    "site": "站点设置",
+    "edit": "编辑",
+    "create": "新建",
+    "save": "保存",
+    "delete": "删除",
+    "locale": "语言",
+    "slug": "别名",
+    "title": "标题",
+    "summary": "摘要",
+    "content": "正文",
+    "coverUrl": "封面图 URL",
+    "order": "排序",
+    "category": "分类",
+    "specs": "规格要点",
+    "type": "类型",
+    "fileUrl": "文件链接",
+    "date": "日期",
+    "tagline": "站点标语",
+    "phone": "电话",
+    "email": "邮箱",
+    "address": "地址",
+    "blocks": "内容块 (JSON)"
+  }
+}

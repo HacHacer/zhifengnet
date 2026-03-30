@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-brand: #b91c1c;
+  --color-brand-dark: #991b1b;
+  --color-surface: #fafafa;
+  --color-muted: #737373;
+}
+
+html {
+  @apply antialiased;
+  font-family:
+    'Noto Sans',
+    'Noto Sans SC',
+    system-ui,
+    -apple-system,
+    sans-serif;
+}
+
+body {
+  @apply bg-white text-neutral-900 min-h-screen break-words;
+  overflow-wrap: anywhere;
+}
+
+.prose-site {
+  @apply text-neutral-700 leading-relaxed max-w-none;
+}
+
+.prose-site h2 {
+  @apply text-xl font-semibold text-neutral-900 mt-8 mb-4;
+}
+
+.prose-site p {
+  @apply mb-4;
+}
+
+.line-clamp-safe {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
